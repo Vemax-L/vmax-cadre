@@ -1,15 +1,15 @@
 {
- "maj": "2026-11-29 22:49",
- "maj_iso": "2026-11-29T22:49:03+01:00",
+ "maj": "2026-11-29 23:04",
+ "maj_iso": "2026-11-29T23:04:08+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 3094,
-   "NQ": 3094,
-   "GC": 3004
+   "ES": 3109,
+   "NQ": 3109,
+   "GC": 3020
   },
   "trous_min": null,
   "services_ko": [],
@@ -125,7 +125,7 @@
    "jours_trades": 17,
    "trades": 39,
    "statut": "en cours",
-   "maj": "2026-11-29 22:49"
+   "maj": "2026-11-29 23:04"
   },
   {
    "nom": "ftmo200k",
@@ -138,7 +138,7 @@
    "jours_trades": 10,
    "trades": 25,
    "statut": "en cours",
-   "maj": "2026-11-29 22:49"
+   "maj": "2026-11-29 23:04"
   },
   {
    "nom": "funded",
@@ -151,7 +151,7 @@
    "jours_trades": 13,
    "trades": 45,
    "statut": "en cours",
-   "maj": "2026-11-29 22:49"
+   "maj": "2026-11-29 23:04"
   },
   {
    "nom": "Matelas 3 mois",
@@ -160,7 +160,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -171,7 +171,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -182,7 +182,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -195,7 +195,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -206,7 +206,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -217,7 +217,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-29 22:49",
+   "maj": "2026-11-29 23:04",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -228,7 +228,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-11-29 22:49"
+   "maj": "2026-11-29 23:04"
   }
  ]
 }
