@@ -1,14 +1,14 @@
 {
- "maj": "2026-11-30 21:58",
- "maj_iso": "2026-11-30T21:58:14+01:00",
+ "maj": "2026-11-30 22:13",
+ "maj_iso": "2026-11-30T22:13:27+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": -1,
-   "NQ": -1,
+   "ES": 0,
+   "NQ": 0,
    "GC": 0
   },
   "trous_min": 0,
@@ -35,8 +35,8 @@
     "brique": "Bande 30 min ES",
     "sens": "vente",
     "statut": "fin",
-    "R": -0.28,
-    "usd": -19,
+    "R": 0.17,
+    "usd": 12,
     "risque": 69
    },
    {
@@ -53,8 +53,8 @@
     "brique": "Bande 30 min ES",
     "sens": "vente",
     "statut": "fin",
-    "R": -0.29,
-    "usd": -46,
+    "R": 0.17,
+    "usd": 27,
     "risque": 159
    },
    {
@@ -79,9 +79,9 @@
     "heure": "20:00",
     "brique": "Bande 30 min ES",
     "sens": "vente",
-    "statut": "fin",
-    "R": -0.29,
-    "usd": -488,
+    "statut": "REEL EA",
+    "R": -0.28,
+    "usd": -463,
     "risque": 1680
    },
    {
@@ -97,14 +97,14 @@
     "heure": "20:00",
     "brique": "Bande 30 min ES",
     "sens": "vente",
-    "statut": "fin",
-    "R": -0.29,
-    "usd": -523,
+    "statut": "REEL EA",
+    "R": -0.33,
+    "usd": -599,
     "risque": 1800
    }
   ],
   "nb": 9,
-  "pnl": -3943,
+  "pnl": -3890,
   "raison_sans_trade": "",
   "positions_ouvertes": [
    {
@@ -204,52 +204,52 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -1235,
+   "solde": -1200,
    "plancher": -1975,
-   "marge": 740,
+   "marge": 775,
    "jours_trades": 18,
    "trades": 41,
    "statut": "en cours",
-   "maj": "2026-11-30 21:58"
+   "maj": "2026-11-30 22:13"
   },
   {
    "nom": "ftmo200k",
    "type": "challenge",
    "depuis": "2026-11-04 22:02",
    "objectif": 20000.0,
-   "solde": -8790,
+   "solde": -8854,
    "plancher": -20000,
-   "marge": 11210,
+   "marge": 11146,
    "jours_trades": 11,
    "trades": 27,
    "statut": "en cours",
-   "maj": "2026-11-30 21:58"
+   "maj": "2026-11-30 22:13"
   },
   {
    "nom": "ftmo200k2",
    "type": "challenge",
    "depuis": "2026-11-30 00:00",
    "objectif": 20000.0,
-   "solde": -3096,
+   "solde": -3071,
    "plancher": -20000,
-   "marge": 16904,
+   "marge": 16929,
    "jours_trades": 1,
    "trades": 3,
    "statut": "en cours",
-   "maj": "2026-11-30 21:58"
+   "maj": "2026-11-30 22:13"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 467,
+   "solde": 540,
    "plancher": 100,
-   "marge": 367,
+   "marge": 440,
    "jours_trades": 14,
    "trades": 47,
    "statut": "en cours",
-   "maj": "2026-11-30 21:58"
+   "maj": "2026-11-30 22:13"
   },
   {
    "nom": "Matelas 3 mois",
@@ -258,7 +258,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -269,7 +269,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -280,7 +280,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -293,7 +293,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -304,7 +304,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -315,7 +315,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-30 21:58",
+   "maj": "2026-11-30 22:13",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -326,7 +326,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-11-30 21:58"
+   "maj": "2026-11-30 22:13"
   }
  ]
 }
