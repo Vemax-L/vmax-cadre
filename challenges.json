@@ -1,6 +1,6 @@
 {
- "maj": "2026-11-30 19:11",
- "maj_iso": "2026-11-30T19:11:08+01:00",
+ "maj": "2026-11-30 19:26",
+ "maj_iso": "2026-11-30T19:26:18+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
@@ -25,18 +25,18 @@
     "heure": "19:10",
     "brique": "Élu NQ retest",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "SL",
+    "R": -1.0,
+    "usd": -75,
     "risque": 75
    },
    {
     "heure": "19:10",
     "brique": "Élu NQ retest",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "SL",
+    "R": -1.0,
+    "usd": -184,
     "risque": 184
    },
    {
@@ -68,27 +68,9 @@
    }
   ],
   "nb": 5,
-  "pnl": -2608,
+  "pnl": -2867,
   "raison_sans_trade": "",
   "positions_ouvertes": [
-   {
-    "marche": "NQ",
-    "sens": "achat",
-    "entree": 27197.75,
-    "stop": 27149.1,
-    "objectif": 27295.05,
-    "risque": 75.0,
-    "heure": "10:02"
-   },
-   {
-    "marche": "NQ",
-    "sens": "achat",
-    "entree": 27197.75,
-    "stop": 27149.1,
-    "objectif": 27295.05,
-    "risque": 184.0,
-    "heure": "10:02"
-   },
    {
     "marche": "ES",
     "sens": "achat",
@@ -186,13 +168,13 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -1136,
+   "solde": -1212,
    "plancher": -1975,
-   "marge": 839,
-   "jours_trades": 17,
-   "trades": 39,
+   "marge": 763,
+   "jours_trades": 18,
+   "trades": 40,
    "statut": "en cours",
-   "maj": "2026-11-30 19:11"
+   "maj": "2026-11-30 19:26"
   },
   {
    "nom": "ftmo200k",
@@ -205,7 +187,7 @@
    "jours_trades": 11,
    "trades": 26,
    "statut": "en cours",
-   "maj": "2026-11-30 19:11"
+   "maj": "2026-11-30 19:26"
   },
   {
    "nom": "ftmo200k2",
@@ -218,20 +200,20 @@
    "jours_trades": 1,
    "trades": 2,
    "statut": "en cours",
-   "maj": "2026-11-30 19:11"
+   "maj": "2026-11-30 19:26"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 697,
+   "solde": 513,
    "plancher": 100,
-   "marge": 597,
-   "jours_trades": 13,
-   "trades": 45,
+   "marge": 413,
+   "jours_trades": 14,
+   "trades": 46,
    "statut": "en cours",
-   "maj": "2026-11-30 19:11"
+   "maj": "2026-11-30 19:26"
   },
   {
    "nom": "Matelas 3 mois",
@@ -240,7 +222,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -251,7 +233,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -262,7 +244,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -275,7 +257,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -286,7 +268,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -297,7 +279,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-11-30 19:11",
+   "maj": "2026-11-30 19:26",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -308,7 +290,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-11-30 19:11"
+   "maj": "2026-11-30 19:26"
   }
  ]
 }
