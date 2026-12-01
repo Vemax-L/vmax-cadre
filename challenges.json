@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-01 04:31",
- "maj_iso": "2026-12-01T04:31:22+01:00",
+ "maj": "2026-12-01 04:46",
+ "maj_iso": "2026-12-01T04:46:26+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
@@ -22,6 +22,24 @@
  "aujourdhui": {
   "trades": [
    {
+    "heure": "04:40",
+    "brique": "Élu GC matin",
+    "sens": "achat",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 35
+   },
+   {
+    "heure": "04:40",
+    "brique": "Élu GC matin",
+    "sens": "achat",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 81
+   },
+   {
     "heure": "02:29",
     "brique": "Or après-midi",
     "sens": "vente",
@@ -31,6 +49,15 @@
     "risque": 1680
    },
    {
+    "heure": "04:44",
+    "brique": "Élu GC matin",
+    "sens": "achat",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 840
+   },
+   {
     "heure": "02:29",
     "brique": "Or après-midi",
     "sens": "vente",
@@ -38,12 +65,48 @@
     "R": -1.02,
     "usd": -1224,
     "risque": 1200
+   },
+   {
+    "heure": "04:44",
+    "brique": "Élu GC matin",
+    "sens": "achat",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 600
    }
   ],
-  "nb": 2,
+  "nb": 6,
   "pnl": -2984,
   "raison_sans_trade": "",
   "positions_ouvertes": [
+   {
+    "marche": "GC",
+    "sens": "achat",
+    "entree": 3621.1,
+    "stop": 3615.1,
+    "objectif": 3631.1,
+    "risque": 35.0,
+    "heure": "40:10"
+   },
+   {
+    "marche": "GC",
+    "sens": "achat",
+    "entree": 3627.9,
+    "stop": 3617.9,
+    "objectif": NaN,
+    "risque": 840.0,
+    "heure": "44:15"
+   },
+   {
+    "marche": "GC",
+    "sens": "achat",
+    "entree": 3621.1,
+    "stop": 3615.1,
+    "objectif": 3631.1,
+    "risque": 81.0,
+    "heure": "40:10"
+   },
    {
     "marche": "ES",
     "sens": "achat",
@@ -88,6 +151,15 @@
     "objectif": 7368.12,
     "risque": 1600.0,
     "heure": "35:00"
+   },
+   {
+    "marche": "GC",
+    "sens": "achat",
+    "entree": 3627.9,
+    "stop": 3617.9,
+    "objectif": NaN,
+    "risque": 600.0,
+    "heure": "44:15"
    },
    {
     "marche": "ES",
@@ -144,7 +216,7 @@
    "jours_trades": 18,
    "trades": 41,
    "statut": "en cours",
-   "maj": "2026-12-01 04:31"
+   "maj": "2026-12-01 04:46"
   },
   {
    "nom": "ftmo200k",
@@ -157,7 +229,7 @@
    "jours_trades": 12,
    "trades": 28,
    "statut": "en cours",
-   "maj": "2026-12-01 04:31"
+   "maj": "2026-12-01 04:46"
   },
   {
    "nom": "ftmo200k2",
@@ -170,7 +242,7 @@
    "jours_trades": 2,
    "trades": 4,
    "statut": "en cours",
-   "maj": "2026-12-01 04:31"
+   "maj": "2026-12-01 04:46"
   },
   {
    "nom": "funded",
@@ -183,7 +255,7 @@
    "jours_trades": 14,
    "trades": 47,
    "statut": "en cours",
-   "maj": "2026-12-01 04:31"
+   "maj": "2026-12-01 04:46"
   },
   {
    "nom": "Matelas 3 mois",
@@ -192,7 +264,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -203,7 +275,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -214,7 +286,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -227,7 +299,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -238,7 +310,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -249,7 +321,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 04:31",
+   "maj": "2026-12-01 04:46",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -260,7 +332,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-01 04:31"
+   "maj": "2026-12-01 04:46"
   }
  ]
 }
