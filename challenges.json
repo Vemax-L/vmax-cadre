@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-01 16:11",
- "maj_iso": "2026-12-01T16:11:52+01:00",
+ "maj": "2026-12-01 16:27",
+ "maj_iso": "2026-12-01T16:27:25+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 167 min",
-   "42 min de trous en séance aujourd'hui",
-   "disque : 3 Go libres",
-   "Bookmap fermé depuis 163 min",
+   "données Bookmap vieilles de 183 min",
+   "58 min de trous en séance aujourd'hui",
+   "disque : 8 Go libres",
+   "Bookmap fermé depuis 179 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 167,
-   "NQ": 167,
-   "GC": 167
+   "ES": 183,
+   "NQ": 183,
+   "GC": 183
   },
-  "trous_min": 42,
+  "trous_min": 58,
   "services_ko": [],
-  "disque_go": 3,
+  "disque_go": 8,
   "reseau": true,
   "marche_ouvert": true,
   "bookmap": false,
@@ -231,10 +231,10 @@
    "n": 5
   },
   "Williams NQ": {
-   "dernier": "2026-11-25",
+   "dernier": "2026-12-01",
    "R": -1.01,
-   "total_R": 6.18,
-   "n": 18
+   "total_R": 5.16,
+   "n": 19
   }
  },
  "challenges": [
@@ -249,7 +249,7 @@
    "jours_trades": 19,
    "trades": 45,
    "statut": "en cours",
-   "maj": "2026-12-01 16:11"
+   "maj": "2026-12-01 16:27"
   },
   {
    "nom": "ftmo200k",
@@ -262,7 +262,7 @@
    "jours_trades": 12,
    "trades": 29,
    "statut": "en cours",
-   "maj": "2026-12-01 16:11"
+   "maj": "2026-12-01 16:27"
   },
   {
    "nom": "ftmo200k2",
@@ -275,7 +275,7 @@
    "jours_trades": 2,
    "trades": 5,
    "statut": "en cours",
-   "maj": "2026-12-01 16:11"
+   "maj": "2026-12-01 16:27"
   },
   {
    "nom": "funded",
@@ -288,7 +288,7 @@
    "jours_trades": 15,
    "trades": 52,
    "statut": "en cours",
-   "maj": "2026-12-01 16:11"
+   "maj": "2026-12-01 16:27"
   },
   {
    "nom": "Matelas 3 mois",
@@ -297,7 +297,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -308,7 +308,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -319,7 +319,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -332,7 +332,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -343,7 +343,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -354,7 +354,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 16:11",
+   "maj": "2026-12-01 16:27",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -365,7 +365,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-01 16:11"
+   "maj": "2026-12-01 16:27"
   }
  ]
 }
