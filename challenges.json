@@ -1,21 +1,20 @@
 {
- "maj": "2026-12-01 22:09",
- "maj_iso": "2026-12-01T22:09:00+01:00",
+ "maj": "2026-12-02 14:16",
+ "maj_iso": "2026-12-02T14:16:12+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 110 min",
-   "388 min de trous en séance aujourd'hui",
+   "données Bookmap vieilles de 1077 min",
    "disque : 9 Go libres",
-   "Bookmap fermé depuis 106 min",
+   "Bookmap fermé depuis 1074 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 110,
-   "NQ": 110,
-   "GC": 110
+   "ES": 1077,
+   "NQ": 1077,
+   "GC": 1077
   },
-  "trous_min": 388,
+  "trous_min": null,
   "services_ko": [],
   "disque_go": 9,
   "reseau": true,
@@ -24,128 +23,10 @@
   "icloud_pin": false
  },
  "aujourdhui": {
-  "trades": [
-   {
-    "heure": "04:40",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "TP",
-    "R": 1.63,
-    "usd": 57,
-    "risque": 35
-   },
-   {
-    "heure": "05:00",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -64,
-    "risque": 62
-   },
-   {
-    "heure": "07:40",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "TP",
-    "R": 1.63,
-    "usd": 56,
-    "risque": 35
-   },
-   {
-    "heure": "07:45",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "TP",
-    "R": 1.63,
-    "usd": 101,
-    "risque": 62
-   },
-   {
-    "heure": "04:40",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "suiveur",
-    "R": 1.75,
-    "usd": 142,
-    "risque": 81
-   },
-   {
-    "heure": "05:00",
-    "brique": "Or 30 min confirmé",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.01,
-    "usd": -307,
-    "risque": 303
-   },
-   {
-    "heure": "05:00",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -121,
-    "risque": 117
-   },
-   {
-    "heure": "07:40",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "suiveur",
-    "R": 1.38,
-    "usd": 43,
-    "risque": 31
-   },
-   {
-    "heure": "07:45",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "suiveur",
-    "R": 1.32,
-    "usd": 142,
-    "risque": 108
-   },
-   {
-    "heure": "02:29",
-    "brique": "Or après-midi",
-    "sens": "vente",
-    "statut": "REEL SL",
-    "R": -1.05,
-    "usd": -1760,
-    "risque": 1680
-   },
-   {
-    "heure": "04:44",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "MAIN",
-    "R": 3.0,
-    "usd": 2523,
-    "risque": 840
-   },
-   {
-    "heure": "02:29",
-    "brique": "Or après-midi",
-    "sens": "vente",
-    "statut": "REEL SL",
-    "R": -1.02,
-    "usd": -1224,
-    "risque": 1200
-   },
-   {
-    "heure": "04:44",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "MAIN",
-    "R": 3.22,
-    "usd": 1931,
-    "risque": 600
-   }
-  ],
-  "nb": 13,
-  "pnl": 1519,
-  "raison_sans_trade": "",
+  "trades": [],
+  "nb": 0,
+  "pnl": 0,
+  "raison_sans_trade": "pas de données fraîches : rien ne peut se déclencher",
   "positions_ouvertes": [
    {
     "marche": "ES",
@@ -202,9 +83,7 @@
     "heure": "35:00"
    }
   ],
-  "refus": [
-   "déjà en position sur GC (règle de l'EA)"
-  ]
+  "refus": []
  },
  "marche": {
   "vix": "VIX 21.96 (clôture du 11/30/2026) → TOP — démarre : ≈ 13 j de challenge attendus | 5 dernières clôtures : 26.4 28.3 26.8 23.8 22.0 | source : CBOE",
@@ -249,7 +128,7 @@
    "jours_trades": 19,
    "trades": 45,
    "statut": "en cours",
-   "maj": "2026-12-01 22:09"
+   "maj": "2026-12-02 14:16"
   },
   {
    "nom": "ftmo200k",
@@ -262,7 +141,7 @@
    "jours_trades": 12,
    "trades": 29,
    "statut": "en cours",
-   "maj": "2026-12-01 22:09"
+   "maj": "2026-12-02 14:16"
   },
   {
    "nom": "ftmo200k2",
@@ -275,7 +154,7 @@
    "jours_trades": 2,
    "trades": 5,
    "statut": "en cours",
-   "maj": "2026-12-01 22:09"
+   "maj": "2026-12-02 14:16"
   },
   {
    "nom": "funded",
@@ -288,7 +167,7 @@
    "jours_trades": 15,
    "trades": 52,
    "statut": "en cours",
-   "maj": "2026-12-01 22:09"
+   "maj": "2026-12-02 14:16"
   },
   {
    "nom": "Matelas 3 mois",
@@ -297,7 +176,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -308,7 +187,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -319,7 +198,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -332,7 +211,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -343,7 +222,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -354,7 +233,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-01 22:09",
+   "maj": "2026-12-02 14:16",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -365,7 +244,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-01 22:09"
+   "maj": "2026-12-02 14:16"
   }
  ]
 }
