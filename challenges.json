@@ -1,16 +1,15 @@
 {
- "maj": "2026-12-07 23:55",
- "maj_iso": "2026-12-07T23:55:55+01:00",
+ "maj": "2026-12-08 00:11",
+ "maj_iso": "2026-12-08T00:11:02+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 55 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 55,
-   "NQ": 55,
-   "GC": 55
+   "ES": -1,
+   "NQ": -1,
+   "GC": 0
   },
   "trous_min": 0,
   "services_ko": [],
@@ -21,56 +20,10 @@
   "icloud_pin": false
  },
  "aujourdhui": {
-  "trades": [
-   {
-    "heure": "13:20",
-    "brique": "Élu NQ retest",
-    "sens": "vente",
-    "statut": "TP",
-    "R": 2.0,
-    "usd": 184,
-    "risque": 92
-   },
-   {
-    "heure": "13:20",
-    "brique": "Élu NQ retest",
-    "sens": "vente",
-    "statut": "TP",
-    "R": 2.0,
-    "usd": 300,
-    "risque": 150
-   },
-   {
-    "heure": "01:15",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "NON OUVERT",
-    "R": 0.0,
-    "usd": 0,
-    "risque": 1260
-   },
-   {
-    "heure": "01:15",
-    "brique": "Or après-midi",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.04,
-    "usd": -1741,
-    "risque": 1680
-   },
-   {
-    "heure": "01:15",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.02,
-    "usd": -917,
-    "risque": 900
-   }
-  ],
-  "nb": 5,
-  "pnl": -2174,
-  "raison_sans_trade": "",
+  "trades": [],
+  "nb": 0,
+  "pnl": 0,
+  "raison_sans_trade": "pas de signal pour l'instant",
   "positions_ouvertes": [
    {
     "marche": "ES",
@@ -127,10 +80,7 @@
     "heure": "35:00"
    }
   ],
-  "refus": [
-   "déjà en position sur GC (règle de l'EA)",
-   "opti (Élu NQ hors range Range Detector)"
-  ]
+  "refus": []
  },
  "marche": {
   "vix": "VIX 21.67 (clôture du 12/04/2026) → TOP — démarre : ≈ 13 j de challenge attendus | 5 dernières clôtures : 22.0 19.3 18.4 18.5 21.7 | source : CBOE",
@@ -175,7 +125,7 @@
    "jours_trades": 22,
    "trades": 50,
    "statut": "en cours",
-   "maj": "2026-12-07 23:55"
+   "maj": "2026-12-08 00:11"
   },
   {
    "nom": "ftmo200k",
@@ -188,7 +138,7 @@
    "jours_trades": 15,
    "trades": 34,
    "statut": "en cours",
-   "maj": "2026-12-07 23:55"
+   "maj": "2026-12-08 00:11"
   },
   {
    "nom": "ftmo200k2",
@@ -201,7 +151,7 @@
    "jours_trades": 5,
    "trades": 11,
    "statut": "en cours",
-   "maj": "2026-12-07 23:55"
+   "maj": "2026-12-08 00:11"
   },
   {
    "nom": "funded",
@@ -214,7 +164,7 @@
    "jours_trades": 18,
    "trades": 57,
    "statut": "en cours",
-   "maj": "2026-12-07 23:55"
+   "maj": "2026-12-08 00:11"
   },
   {
    "nom": "Matelas 3 mois",
@@ -223,7 +173,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -234,7 +184,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -245,7 +195,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -258,7 +208,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -269,7 +219,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -280,7 +230,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 23:55",
+   "maj": "2026-12-08 00:11",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -291,7 +241,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-07 23:55"
+   "maj": "2026-12-08 00:11"
   }
  ]
 }
