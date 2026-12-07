@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-07 13:18",
- "maj_iso": "2026-12-07T13:18:56+01:00",
+ "maj": "2026-12-07 13:34",
+ "maj_iso": "2026-12-07T13:34:03+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": -1,
+   "ES": 0,
    "NQ": -1,
    "GC": 0
   },
@@ -21,6 +21,33 @@
  },
  "aujourdhui": {
   "trades": [
+   {
+    "heure": "13:20",
+    "brique": "Élu NQ retest",
+    "sens": "vente",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 92
+   },
+   {
+    "heure": "13:20",
+    "brique": "Élu NQ retest",
+    "sens": "vente",
+    "statut": "OUVERT",
+    "R": null,
+    "usd": null,
+    "risque": 150
+   },
+   {
+    "heure": "01:15",
+    "brique": "Élu GC matin",
+    "sens": "achat",
+    "statut": "NON OUVERT",
+    "R": 0.0,
+    "usd": 0,
+    "risque": 1260
+   },
    {
     "heure": "01:15",
     "brique": "Or après-midi",
@@ -40,10 +67,28 @@
     "risque": 900
    }
   ],
-  "nb": 2,
+  "nb": 5,
   "pnl": -2658,
   "raison_sans_trade": "",
   "positions_ouvertes": [
+   {
+    "marche": "NQ",
+    "sens": "vente",
+    "entree": 26727.75,
+    "stop": 26798.72,
+    "objectif": 26585.81,
+    "risque": 92.0,
+    "heure": "20:04"
+   },
+   {
+    "marche": "NQ",
+    "sens": "vente",
+    "entree": 26727.75,
+    "stop": 26798.72,
+    "objectif": 26585.81,
+    "risque": 150.0,
+    "heure": "20:04"
+   },
    {
     "marche": "ES",
     "sens": "achat",
@@ -100,7 +145,8 @@
    }
   ],
   "refus": [
-   "déjà en position sur GC (règle de l'EA)"
+   "déjà en position sur GC (règle de l'EA)",
+   "opti (Élu NQ hors range Range Detector)"
   ]
  },
  "marche": {
@@ -146,7 +192,7 @@
    "jours_trades": 21,
    "trades": 49,
    "statut": "en cours",
-   "maj": "2026-12-07 13:18"
+   "maj": "2026-12-07 13:34"
   },
   {
    "nom": "ftmo200k",
@@ -159,7 +205,7 @@
    "jours_trades": 15,
    "trades": 34,
    "statut": "en cours",
-   "maj": "2026-12-07 13:18"
+   "maj": "2026-12-07 13:34"
   },
   {
    "nom": "ftmo200k2",
@@ -170,9 +216,9 @@
    "plancher": -20000,
    "marge": 14691,
    "jours_trades": 5,
-   "trades": 10,
+   "trades": 11,
    "statut": "en cours",
-   "maj": "2026-12-07 13:18"
+   "maj": "2026-12-07 13:34"
   },
   {
    "nom": "funded",
@@ -185,7 +231,7 @@
    "jours_trades": 17,
    "trades": 56,
    "statut": "en cours",
-   "maj": "2026-12-07 13:18"
+   "maj": "2026-12-07 13:34"
   },
   {
    "nom": "Matelas 3 mois",
@@ -194,7 +240,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -205,7 +251,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -216,7 +262,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -229,7 +275,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -240,7 +286,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -251,7 +297,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 13:18",
+   "maj": "2026-12-07 13:34",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -262,7 +308,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-07 13:18"
+   "maj": "2026-12-07 13:34"
   }
  ]
 }
