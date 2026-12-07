@@ -1,19 +1,19 @@
 {
- "maj": "2026-12-07 14:34",
- "maj_iso": "2026-12-07T14:34:29+01:00",
+ "maj": "2026-12-07 14:49",
+ "maj_iso": "2026-12-07T14:49:34+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": -1,
+   "ES": 0,
    "NQ": 0,
    "GC": 0
   },
   "trous_min": 0,
   "services_ko": [],
-  "disque_go": 66,
+  "disque_go": 69,
   "reseau": true,
   "marche_ouvert": true,
   "bookmap": true,
@@ -25,18 +25,18 @@
     "heure": "13:20",
     "brique": "Élu NQ retest",
     "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "TP",
+    "R": 2.0,
+    "usd": 184,
     "risque": 92
    },
    {
     "heure": "13:20",
     "brique": "Élu NQ retest",
     "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "TP",
+    "R": 2.0,
+    "usd": 300,
     "risque": 150
    },
    {
@@ -68,27 +68,9 @@
    }
   ],
   "nb": 5,
-  "pnl": -2658,
+  "pnl": -2174,
   "raison_sans_trade": "",
   "positions_ouvertes": [
-   {
-    "marche": "NQ",
-    "sens": "vente",
-    "entree": 26727.75,
-    "stop": 26798.72,
-    "objectif": 26585.81,
-    "risque": 92.0,
-    "heure": "20:04"
-   },
-   {
-    "marche": "NQ",
-    "sens": "vente",
-    "entree": 26727.75,
-    "stop": 26798.72,
-    "objectif": 26585.81,
-    "risque": 150.0,
-    "heure": "20:04"
-   },
    {
     "marche": "ES",
     "sens": "achat",
@@ -186,13 +168,13 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -950,
+   "solde": -766,
    "plancher": -1975,
-   "marge": 1025,
-   "jours_trades": 21,
-   "trades": 49,
+   "marge": 1209,
+   "jours_trades": 22,
+   "trades": 50,
    "statut": "en cours",
-   "maj": "2026-12-07 14:34"
+   "maj": "2026-12-07 14:49"
   },
   {
    "nom": "ftmo200k",
@@ -205,7 +187,7 @@
    "jours_trades": 15,
    "trades": 34,
    "statut": "en cours",
-   "maj": "2026-12-07 14:34"
+   "maj": "2026-12-07 14:49"
   },
   {
    "nom": "ftmo200k2",
@@ -218,20 +200,20 @@
    "jours_trades": 5,
    "trades": 11,
    "statut": "en cours",
-   "maj": "2026-12-07 14:34"
+   "maj": "2026-12-07 14:49"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 446,
+   "solde": 746,
    "plancher": 100,
-   "marge": 346,
-   "jours_trades": 17,
-   "trades": 56,
+   "marge": 646,
+   "jours_trades": 18,
+   "trades": 57,
    "statut": "en cours",
-   "maj": "2026-12-07 14:34"
+   "maj": "2026-12-07 14:49"
   },
   {
    "nom": "Matelas 3 mois",
@@ -240,7 +222,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -251,7 +233,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -262,7 +244,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -275,7 +257,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -286,7 +268,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -297,7 +279,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-07 14:34",
+   "maj": "2026-12-07 14:49",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -308,7 +290,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-07 14:34"
+   "maj": "2026-12-07 14:49"
   }
  ]
 }
