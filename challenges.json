@@ -1,212 +1,29 @@
 {
- "maj": "2026-12-08 23:51",
- "maj_iso": "2026-12-08T23:51:50+01:00",
+ "maj": "2026-12-09 00:07",
+ "maj_iso": "2026-12-09T00:07:05+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 51 min",
-   "Bookmap fermé depuis 40 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 51,
-   "NQ": 51,
-   "GC": 51
+   "ES": -1,
+   "NQ": -1,
+   "GC": 0
   },
   "trous_min": 0,
   "services_ko": [],
-  "disque_go": 68,
+  "disque_go": 62,
   "reseau": true,
   "marche_ouvert": true,
-  "bookmap": false,
+  "bookmap": true,
   "icloud_pin": false
  },
  "aujourdhui": {
-  "trades": [
-   {
-    "heure": "05:50",
-    "brique": "Élu GC matin",
-    "sens": "vente",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -56,
-    "risque": 54
-   },
-   {
-    "heure": "08:20",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -54,
-    "risque": 52
-   },
-   {
-    "heure": "14:50",
-    "brique": "Élu NQ retest",
-    "sens": "vente",
-    "statut": "SL",
-    "R": -1.0,
-    "usd": -99,
-    "risque": 99
-   },
-   {
-    "heure": "15:50",
-    "brique": "ORB NQ",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.01,
-    "usd": -36,
-    "risque": 36
-   },
-   {
-    "heure": "05:50",
-    "brique": "Élu GC matin",
-    "sens": "vente",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -98,
-    "risque": 95
-   },
-   {
-    "heure": "08:20",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.03,
-    "usd": -91,
-    "risque": 89
-   },
-   {
-    "heure": "13:00",
-    "brique": "Or 1 h 12–18 h",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.01,
-    "usd": -83,
-    "risque": 82
-   },
-   {
-    "heure": "15:50",
-    "brique": "ORB NQ",
-    "sens": "achat",
-    "statut": "SL",
-    "R": -1.01,
-    "usd": -62,
-    "risque": 61
-   },
-   {
-    "heure": "05:50",
-    "brique": "Élu GC matin",
-    "sens": "vente",
-    "statut": "REEL SL",
-    "R": -1.02,
-    "usd": -427,
-    "risque": 420
-   },
-   {
-    "heure": "08:10",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "NON OUVERT",
-    "R": 0.0,
-    "usd": 0,
-    "risque": 840
-   },
-   {
-    "heure": "08:10",
-    "brique": "Or après-midi",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.01,
-    "usd": -1445,
-    "risque": 1426
-   },
-   {
-    "heure": "14:50",
-    "brique": "Élu NQ retest",
-    "sens": "vente",
-    "statut": "MAIN",
-    "R": 0.87,
-    "usd": 1122,
-    "risque": 1282
-   },
-   {
-    "heure": "15:50",
-    "brique": "ORB NQ",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.02,
-    "usd": -343,
-    "risque": 336
-   },
-   {
-    "heure": "22:10",
-    "brique": "Or après-midi",
-    "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
-    "risque": 1360
-   },
-   {
-    "heure": "05:50",
-    "brique": "Élu GC matin",
-    "sens": "vente",
-    "statut": "REEL SL",
-    "R": -1.04,
-    "usd": -313,
-    "risque": 300
-   },
-   {
-    "heure": "08:10",
-    "brique": "Or après-midi",
-    "sens": "achat",
-    "statut": "NON OUVERT",
-    "R": 0.0,
-    "usd": 0,
-    "risque": 810
-   },
-   {
-    "heure": "08:10",
-    "brique": "Élu GC matin",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.03,
-    "usd": -615,
-    "risque": 600
-   },
-   {
-    "heure": "14:50",
-    "brique": "Élu NQ retest",
-    "sens": "vente",
-    "statut": "MAIN",
-    "R": 1.03,
-    "usd": 773,
-    "risque": 749
-   },
-   {
-    "heure": "15:50",
-    "brique": "ORB NQ",
-    "sens": "achat",
-    "statut": "REEL SL",
-    "R": -1.0,
-    "usd": -241,
-    "risque": 240
-   },
-   {
-    "heure": "22:10",
-    "brique": "Or après-midi",
-    "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
-    "risque": 802
-   }
-  ],
-  "nb": 20,
-  "pnl": -2068,
-  "raison_sans_trade": "",
+  "trades": [],
+  "nb": 0,
+  "pnl": 0,
+  "raison_sans_trade": "annonce majeure aujourd'hui (FOMC) : le chef ne trade pas",
   "positions_ouvertes": [
    {
     "marche": "GC",
@@ -290,17 +107,12 @@
     "heure": "35:00"
    }
   ],
-  "refus": [
-   "2 pertes (US)",
-   "2 pertes (avant 15:30)",
-   "déjà en position sur GC (règle de l'EA)",
-   "opti (Élu NQ hors range Range Detector)"
-  ]
+  "refus": []
  },
  "marche": {
   "vix": "VIX 23.26 (clôture du 12/07/2026) → TOP — démarre : ≈ 13 j de challenge attendus | 5 dernières clôtures : 19.1 18.2 18.5 21.7 23.3 | source : CBOE",
-  "prochaine_annonce": "Wed 09/12 20:00 — FOMC",
-  "annonce_aujourdhui": ""
+  "prochaine_annonce": "Thu 10/12 14:30 — CPI",
+  "annonce_aujourdhui": "FOMC"
  },
  "icare": {
   "Or lundi": {
@@ -340,7 +152,7 @@
    "jours_trades": 23,
    "trades": 54,
    "statut": "en cours",
-   "maj": "2026-12-08 23:51"
+   "maj": "2026-12-09 00:07"
   },
   {
    "nom": "ftmo200k",
@@ -353,7 +165,7 @@
    "jours_trades": 16,
    "trades": 39,
    "statut": "en cours",
-   "maj": "2026-12-08 23:51"
+   "maj": "2026-12-09 00:07"
   },
   {
    "nom": "ftmo200k2",
@@ -366,7 +178,7 @@
    "jours_trades": 6,
    "trades": 16,
    "statut": "en cours",
-   "maj": "2026-12-08 23:51"
+   "maj": "2026-12-09 00:07"
   },
   {
    "nom": "funded",
@@ -379,7 +191,7 @@
    "jours_trades": 19,
    "trades": 61,
    "statut": "en cours",
-   "maj": "2026-12-08 23:51"
+   "maj": "2026-12-09 00:07"
   },
   {
    "nom": "Matelas 3 mois",
@@ -388,7 +200,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -399,7 +211,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -410,7 +222,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -423,7 +235,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -434,7 +246,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -445,7 +257,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-08 23:51",
+   "maj": "2026-12-09 00:07",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -456,7 +268,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-08 23:51"
+   "maj": "2026-12-09 00:07"
   }
  ]
 }
