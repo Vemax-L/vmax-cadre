@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-11 03:09",
- "maj_iso": "2026-12-11T03:09:14+01:00",
+ "maj": "2026-12-11 03:24",
+ "maj_iso": "2026-12-11T03:24:19+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
@@ -20,10 +20,29 @@
   "icloud_pin": false
  },
  "aujourdhui": {
-  "trades": [],
-  "nb": 0,
-  "pnl": 0,
-  "raison_sans_trade": "pas de signal pour l'instant",
+  "trades": [
+   {
+    "heure": "03:15",
+    "brique": "Élu GC matin",
+    "sens": "vente",
+    "statut": "SL",
+    "R": -1.03,
+    "usd": -22,
+    "risque": 22
+   },
+   {
+    "heure": "03:15",
+    "brique": "Élu GC matin",
+    "sens": "vente",
+    "statut": "SL",
+    "R": -1.03,
+    "usd": -37,
+    "risque": 36
+   }
+  ],
+  "nb": 2,
+  "pnl": -59,
+  "raison_sans_trade": "",
   "positions_ouvertes": [
    {
     "marche": "NQ",
@@ -89,7 +108,9 @@
     "heure": "35:00"
    }
   ],
-  "refus": []
+  "refus": [
+   "vente de nuit (La Manne, avant 5 h)"
+  ]
  },
  "marche": {
   "vix": "VIX 20.73 (clôture du 12/09/2026) → TOP — démarre : ≈ 13 j de challenge attendus | 5 dernières clôtures : 18.5 21.7 23.3 21.8 20.7 | source : CBOE",
@@ -128,13 +149,13 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -1011,
+   "solde": -1033,
    "plancher": -1975,
-   "marge": 964,
-   "jours_trades": 23,
-   "trades": 54,
+   "marge": 942,
+   "jours_trades": 24,
+   "trades": 55,
    "statut": "en cours",
-   "maj": "2026-12-11 03:09"
+   "maj": "2026-12-11 03:24"
   },
   {
    "nom": "ftmo200k",
@@ -147,7 +168,7 @@
    "jours_trades": 16,
    "trades": 41,
    "statut": "en cours",
-   "maj": "2026-12-11 03:09"
+   "maj": "2026-12-11 03:24"
   },
   {
    "nom": "ftmo200k2",
@@ -160,20 +181,20 @@
    "jours_trades": 6,
    "trades": 17,
    "statut": "en cours",
-   "maj": "2026-12-11 03:09"
+   "maj": "2026-12-11 03:24"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 411,
+   "solde": 374,
    "plancher": 100,
-   "marge": 311,
-   "jours_trades": 19,
-   "trades": 61,
+   "marge": 274,
+   "jours_trades": 20,
+   "trades": 62,
    "statut": "en cours",
-   "maj": "2026-12-11 03:09"
+   "maj": "2026-12-11 03:24"
   },
   {
    "nom": "Matelas 3 mois",
@@ -182,7 +203,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -193,7 +214,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -204,7 +225,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -217,7 +238,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -228,7 +249,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -239,7 +260,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-11 03:09",
+   "maj": "2026-12-11 03:24",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -250,7 +271,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-11 03:09"
+   "maj": "2026-12-11 03:24"
   }
  ]
 }
