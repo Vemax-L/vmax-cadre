@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-14 03:11",
- "maj_iso": "2026-12-14T03:11:11+01:00",
+ "maj": "2026-12-14 03:26",
+ "maj_iso": "2026-12-14T03:26:18+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 188 min",
+   "données Bookmap vieilles de 203 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 188,
-   "NQ": 188,
+   "ES": 203,
+   "NQ": 203,
    "GC": 0
   },
   "trous_min": 0,
@@ -26,43 +26,25 @@
     "heure": "03:00",
     "brique": "Élu GC matin",
     "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "SL",
+    "R": -1.03,
+    "usd": -22,
     "risque": 21
    },
    {
     "heure": "03:00",
     "brique": "Élu GC matin",
     "sens": "vente",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "SL",
+    "R": -1.03,
+    "usd": -36,
     "risque": 35
    }
   ],
   "nb": 2,
-  "pnl": 0,
+  "pnl": -58,
   "raison_sans_trade": "",
   "positions_ouvertes": [
-   {
-    "marche": "GC",
-    "sens": "vente",
-    "entree": 3705.5,
-    "stop": 3711.5,
-    "objectif": 3695.5,
-    "risque": 21.0,
-    "heure": "00:18"
-   },
-   {
-    "marche": "GC",
-    "sens": "vente",
-    "entree": 3705.5,
-    "stop": 3711.5,
-    "objectif": 3695.5,
-    "risque": 35.0,
-    "heure": "00:18"
-   },
    {
     "marche": "NQ",
     "sens": "vente",
@@ -168,13 +150,13 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -1033,
+   "solde": -1055,
    "plancher": -1975,
-   "marge": 942,
-   "jours_trades": 24,
-   "trades": 55,
+   "marge": 920,
+   "jours_trades": 25,
+   "trades": 56,
    "statut": "en cours",
-   "maj": "2026-12-14 03:11"
+   "maj": "2026-12-14 03:26"
   },
   {
    "nom": "ftmo200k",
@@ -187,7 +169,7 @@
    "jours_trades": 16,
    "trades": 41,
    "statut": "en cours",
-   "maj": "2026-12-14 03:11"
+   "maj": "2026-12-14 03:26"
   },
   {
    "nom": "ftmo200k2",
@@ -200,20 +182,20 @@
    "jours_trades": 6,
    "trades": 16,
    "statut": "en cours",
-   "maj": "2026-12-14 03:11"
+   "maj": "2026-12-14 03:26"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 374,
+   "solde": 337,
    "plancher": 100,
-   "marge": 274,
-   "jours_trades": 20,
-   "trades": 62,
+   "marge": 237,
+   "jours_trades": 21,
+   "trades": 63,
    "statut": "en cours",
-   "maj": "2026-12-14 03:11"
+   "maj": "2026-12-14 03:26"
   },
   {
    "nom": "Matelas 3 mois",
@@ -222,7 +204,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -233,7 +215,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -244,7 +226,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -257,7 +239,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -268,7 +250,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -279,7 +261,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-14 03:11",
+   "maj": "2026-12-14 03:26",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -290,7 +272,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-14 03:11"
+   "maj": "2026-12-14 03:26"
   }
  ]
 }
