@@ -1,20 +1,20 @@
 {
- "maj": "2026-12-18 16:45",
- "maj_iso": "2026-12-18T16:45:38+01:00",
+ "maj": "2026-12-18 17:00",
+ "maj_iso": "2026-12-18T17:00:43+01:00",
  "systeme": {
   "go": false,
   "bloquants": [
-   "données Bookmap vieilles de 6762 min",
+   "données Bookmap vieilles de 6777 min",
    "iCloud : « Conserver le téléchargement » perdu sur « 12 - trading »"
   ],
   "donnees_min": {
-   "ES": 6762,
-   "NQ": 6762,
+   "ES": 6777,
+   "NQ": 6777,
    "GC": 0
   },
   "trous_min": null,
   "services_ko": [],
-  "disque_go": 52,
+  "disque_go": 53,
   "reseau": true,
   "marche_ouvert": true,
   "bookmap": true,
@@ -26,9 +26,9 @@
     "heure": "15:50",
     "brique": "ORB ES",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "TP",
+    "R": 1.98,
+    "usd": 92,
     "risque": 46
    },
    {
@@ -37,16 +37,16 @@
     "sens": "achat",
     "statut": "SL",
     "R": -1.01,
-    "usd": -31,
-    "risque": 31
+    "usd": -115,
+    "risque": 114
    },
    {
     "heure": "15:50",
     "brique": "ORB ES",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "TP",
+    "R": 1.98,
+    "usd": 144,
     "risque": 73
    },
    {
@@ -55,8 +55,8 @@
     "sens": "achat",
     "statut": "SL",
     "R": -1.01,
-    "usd": -49,
-    "risque": 49
+    "usd": -190,
+    "risque": 188
    },
    {
     "heure": "15:50",
@@ -71,9 +71,9 @@
     "heure": "15:50",
     "brique": "ORB ES",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "REEL TP",
+    "R": 2.0,
+    "usd": 1006,
     "risque": 504
    },
    {
@@ -89,43 +89,16 @@
     "heure": "15:50",
     "brique": "ORB ES",
     "sens": "achat",
-    "statut": "OUVERT",
-    "R": null,
-    "usd": null,
+    "statut": "REEL TP",
+    "R": 2.01,
+    "usd": 723,
     "risque": 360
    }
   ],
   "nb": 8,
-  "pnl": -660,
+  "pnl": 1080,
   "raison_sans_trade": "",
   "positions_ouvertes": [
-   {
-    "marche": "ES",
-    "sens": "achat",
-    "entree": 7222.08,
-    "stop": 7199.48,
-    "objectif": 7267.28,
-    "risque": 46.0,
-    "heure": "50:00"
-   },
-   {
-    "marche": "ES",
-    "sens": "achat",
-    "entree": 7222.08,
-    "stop": 7199.48,
-    "objectif": 7267.28,
-    "risque": 504.0,
-    "heure": "50:00"
-   },
-   {
-    "marche": "ES",
-    "sens": "achat",
-    "entree": 7222.08,
-    "stop": 7199.48,
-    "objectif": 7267.28,
-    "risque": 73.0,
-    "heure": "50:00"
-   },
    {
     "marche": "NQ",
     "sens": "vente",
@@ -183,15 +156,6 @@
    {
     "marche": "ES",
     "sens": "achat",
-    "entree": 7222.08,
-    "stop": 7199.48,
-    "objectif": 7267.28,
-    "risque": 360.0,
-    "heure": "50:00"
-   },
-   {
-    "marche": "ES",
-    "sens": "achat",
     "entree": 7258.25,
     "stop": 7221.62,
     "objectif": 7368.12,
@@ -240,52 +204,52 @@
    "type": "challenge",
    "depuis": "2026-10-23",
    "objectif": 3000.0,
-   "solde": -1149,
+   "solde": -1141,
    "plancher": -1975,
-   "marge": 826,
+   "marge": 834,
    "jours_trades": 27,
-   "trades": 60,
+   "trades": 61,
    "statut": "en cours",
-   "maj": "2026-12-18 16:45"
+   "maj": "2026-12-18 17:00"
   },
   {
    "nom": "ftmo200k",
    "type": "challenge",
    "depuis": "2026-11-04 22:02",
    "objectif": 20000.0,
-   "solde": -11468,
+   "solde": -10745,
    "plancher": -20000,
-   "marge": 8532,
+   "marge": 9255,
    "jours_trades": 19,
-   "trades": 46,
+   "trades": 47,
    "statut": "en cours",
-   "maj": "2026-12-18 16:45"
+   "maj": "2026-12-18 17:00"
   },
   {
    "nom": "ftmo200k2",
    "type": "challenge",
    "depuis": "2026-11-30 00:00",
    "objectif": 20000.0,
-   "solde": -5580,
+   "solde": -4574,
    "plancher": -20000,
-   "marge": 14420,
+   "marge": 15426,
    "jours_trades": 9,
-   "trades": 23,
+   "trades": 24,
    "statut": "en cours",
-   "maj": "2026-12-18 16:45"
+   "maj": "2026-12-18 17:00"
   },
   {
    "nom": "funded",
    "type": "financé",
    "depuis": "2026-11-02",
    "objectif": 999999.0,
-   "solde": 187,
+   "solde": 191,
    "plancher": 100,
-   "marge": 87,
+   "marge": 91,
    "jours_trades": 23,
-   "trades": 67,
+   "trades": 68,
    "statut": "en cours",
-   "maj": "2026-12-18 16:45"
+   "maj": "2026-12-18 17:00"
   },
   {
    "nom": "Matelas 3 mois",
@@ -294,7 +258,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -305,7 +269,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -316,7 +280,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   }
@@ -329,7 +293,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 8,700 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "sécurité avant tout"
   },
@@ -340,7 +304,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 6,000 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "montant à préciser par V-max"
   },
@@ -351,7 +315,7 @@
    "solde": 0,
    "progression": 0.0,
    "statut": "il manque 34,000 €",
-   "maj": "2026-12-18 16:45",
+   "maj": "2026-12-18 17:00",
    "depuis": "",
    "note": "32 500 + frais ; cash, sans crédit"
   },
@@ -362,7 +326,7 @@
    "solde": 0,
    "progression": null,
    "statut": "payouts bruts 0 $ − réserve 35 % + épargne 0 × 776 € ; EURUSD 1.097",
-   "maj": "2026-12-18 16:45"
+   "maj": "2026-12-18 17:00"
   }
  ]
 }
